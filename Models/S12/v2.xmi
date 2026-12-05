@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OO:Model xmi:version="2.0"
+    xmlns:xmi="http://www.omg.org/XMI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:OO="OO"
+    xmi:id="af6dd01c-307b-4445-b6fc-9ec5a69cd1a2"
+    name="Scenario1">
+  <contents
+      xsi:type="OO:Class"
+      xmi:id="553fec6f-33aa-4188-980f-f658ec978232"
+      name="Person"
+      extendedBy="af6dd01c-307b-4445-b6fc-9ec5a69cd111 af6dd01c-307b-4445-b6fc-9ec5a69cd147 //@contents.3"/>
+  <contents
+      xsi:type="OO:Class"
+      xmi:id="af6dd01c-307b-4445-b6fc-9ec5a69cd147"
+      name="Professor"
+      extends="553fec6f-33aa-4188-980f-f658ec978232">
+    <features
+        xsi:type="OO:Operation"
+        xmi:id="553fec6f-33aa-4188-980f-f658ec978000"
+        name="getLectures()"/>
+  </contents>
+  <contents
+      xsi:type="OO:Class"
+      xmi:id="af6dd01c-307b-4445-b6fc-9ec5a69cd111"
+      name="Assistant"
+      extends="553fec6f-33aa-4188-980f-f658ec978232">
+    <features
+        xsi:type="OO:Operation"
+        xmi:id="553fec6f-33aa-4188-980f-f658ec978777"
+        name="getLectures()"/>
+  </contents>
+  <contents
+      xsi:type="OO:Class"
+	xmi:id="af6dd01c-307b-4445-b6fc-9ec5a69cd753"
+      name="ProjectAssistant"
+      extends="553fec6f-33aa-4188-980f-f658ec978232"/>
+</OO:Model>
