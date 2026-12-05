@@ -76,11 +76,6 @@ git clone https://github.com/SKasaei/LLM-Semantic-Conflict-Management.git
 cd LLM-Semantic-Conflict-Management
 ```
 
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
 
 ### Running the Implementation
 
