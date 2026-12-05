@@ -85,32 +85,42 @@ The repository provides two Python scripts for preparing the inputs to semantic 
 
 Use `xmi_to_smg.py` to transform the input metamodel and base model into their Semantic Model Graph representation.
 
+```bash
+python xmi_to_smg.py model.ecore model.xmi \
+    --output model_for_llm.txt \
+    --json model_smg.json
+```
+
 **2. Change Detection**
 
 Use `change_detector.py` to identify and extract the changes between the base model and the two independently modified versions.
 
-The resulting SMG and structured change descriptions serve as inputs to the subsequent LLM-based semantic conflict analysis.
+```bash
+python change_detector.py ^
+  --ecore models/model.ecore ^
+  --base models/base.xmi ^
+  --v1 models/v1.xmi ^
+  --v2 models/v2.xmi ^
+  --output output/changes.json
+```
 
-Detailed execution commands and configuration requirements can be provided alongside the implementation.
+The resulting SMG and structured change descriptions serve as inputs to the subsequent LLM-based semantic conflict analysis.
 
 ## Citation
 
 If you use this repository or build upon the proposed approach, please cite the accompanying research paper:
 
 ```bibtex
-@article{Kasaei2026SemanticConflict,
+@article{To be completed,
   title   = {Context-Aware Semantic Conflict Management in Model Merging Using Large Language Models},
-  author  = {Kasaei, Mohammad-Sajad and others},
+  author  = {To be completed},
   journal = {To be completed},
-  year    = {2026}
+  year    = {To be completed}
 }
 ```
 
 The citation information will be updated upon publication.
 
-## License
-
-The licensing terms for the source code and experimental artifacts are specified in the repository's `LICENSE` file.
 
 ## Acknowledgment
 
