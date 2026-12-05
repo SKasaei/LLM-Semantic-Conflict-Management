@@ -25,15 +25,9 @@ The change detection component supports the following operations:
 
 The generated SMG and structured change descriptions provide the main inputs to the LLM-based semantic conflict management process, together with optional contextual information.
 
-### 2. Metamodel
+### 2. Models and Experimental Scenarios
 
-The repository includes the Ecore metamodel used to define the modeling concepts, relationships, and structural constraints of the evaluated models.
-
-The metamodel provides the structural and semantic foundation for constructing the Semantic Model Graph and interpreting the changes introduced by contributors.
-
-### 3. Models and Experimental Scenarios
-
-The `models/` directory contains the input models used in the experimental evaluation.
+The `models/` directory contains the input models and Ecore metamodel used in the experimental evaluation.
 
 The dataset consists of **15 model-conflict scenarios**. Each scenario contains three model versions:
 
@@ -43,7 +37,7 @@ The dataset consists of **15 model-conflict scenarios**. Each scenario contains 
 
 These model versions represent concurrent model evolution and provide the inputs for identifying and analyzing the changes introduced by the two contributors.
 
-### 4. Experimental Results
+### 3. Experimental Results
 
 The `results/` directory contains the experimental artifacts obtained from executing the 15 scenarios using three LLMs:
 
@@ -61,8 +55,6 @@ For each scenario, LLM, and configuration, the experimental artifacts include:
 - **Execution prompts:** The prompts submitted to the LLM, documenting the instructions and input information used for each analysis.
 - **Raw LLM responses:** The original responses returned by the LLM, preserving the generated conflict analyses, explanations, and resolution recommendations.
 - **Execution results:** The outputs associated with the corresponding experimental scenario and configuration.
-
-Providing both prompts and raw responses makes it possible to inspect the inputs and outputs of individual LLM executions and supports transparency in the experimental evaluation.
 
 ## Repository Structure
 
