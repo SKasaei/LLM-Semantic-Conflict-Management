@@ -2,9 +2,6 @@
 
 This repository contains the implementation and experimental artifacts accompanying the research paper **"Context-Aware Semantic Conflict Management in Model Merging Using Large Language Models."**
 
-The project investigates the application of Large Language Models (LLMs) to semantic conflict analysis and resolution recommendation in collaborative model merging. It combines metamodel-aware semantic representations, structured descriptions of concurrent model changes, and optional contextual information to identify and interpret conflicts that may not be detectable through syntactic comparison alone.
-
-The proposed approach complements conventional model comparison and conflict detection techniques. Rather than automatically modifying or merging models, it uses LLMs to analyze potential semantic conflicts, explain their implications, and provide resolution recommendations to support modelers in making informed decisions.
 
 ## Repository Contents
 
